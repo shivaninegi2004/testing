@@ -1,0 +1,28 @@
+#myCalender {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px;
+}
+#myCalender .rdp-months {
+  flex-wrap: nowrap !important;
+
+}
+
+#myCalender .day {
+  font-size: 10px;
+  background-color: red !important;
+}
+
+.my-range-middle {
+  background-color: #2cf719 ;  /* Light blue background */
+  color: #003366;             /* Dark blue text */
+}
+
+.my-range-start,
+.my-range-end {
+  background-color: #5e84f5 !important; /* Darker blue for start and end */
+  color: #ffffff !important;              /* White text for contrast */
+}
+
+.my-selected {
+  background-color: #ff5e0018; /* Applies if a single date is selected */
+  color: black;
+}

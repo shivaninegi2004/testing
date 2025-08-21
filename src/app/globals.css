@@ -1,0 +1,464 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"); */
+/* @import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"); */
+
+:root {
+  /* --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255; */
+}
+
+@media (prefers-color-scheme: dark) {
+  /* :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  } */
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+/* @layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+} */
+
+/* ==================  Back ground image  */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: "Lato", sans-serif !important; */
+}
+
+/* 
+@font-face {
+  font-family: "Lato", sans-serif !important;
+} */
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  cursor: default;
+}
+
+/* li {
+  list-style-type: none;
+}  */
+/* Blog Single Page-------------  */
+#blogDetail ul,
+#blogDetail ol,
+#tod_Content ul,
+#tod_Content ol {
+  padding-left: 30px;
+}
+
+/* #blogDetail h1 {
+  font-size: 28px; 
+}
+#blogDetail h2 {
+  font-size: 24px; 
+}
+#blogDetail h3 {
+  font-size: 20px; 
+ 
+} */
+
+#blogDetail ul li,
+#tod_Content ul li {
+  list-style-type: disc;
+}
+
+#blogDetail ol li,
+#tod_Content ol li {
+  list-style-type: number;
+}
+
+#blogDetail a,
+#tod_Content a {
+  color: #4286f4 !important;
+  /* Set the desired color with high specificity */
+  text-decoration: underline;
+  /* Optional: Override text-decoration if necessary */
+}
+
+#blogDetail p,
+#tod_Content p {
+  margin-top: 5px;
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+#blogDetail table tr:first-child {
+  background-color: #e5e7eb;
+}
+
+/* end Blog Single page */
+
+.my_bg_image {
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* =================  */
+
+.primary_gradient_color {
+  background: linear-gradient(90deg, #eb840c 0%, #ef5600 100%);
+}
+.primary_gradient_color_v2 {
+  background: linear-gradient(90deg, #7C93E9 0%, #3D5FDD 100%);
+}
+.ta_bg_color_v2 {
+  background: #0075FF;
+}
+
+.primary_gradient_color_travel_agent {
+  background-color: #0075ff;
+}
+
+.offer_card_gradient_color {
+  background: linear-gradient(90deg, #130b50ba 0%, #2b19b6c2 100%);
+  /* opacity: 0.8; */
+}
+
+.stroy_landscape {
+  background: linear-gradient(
+    180deg,
+    rgba(217, 217, 217, 0) -3.65%,
+    #050122c9 33.46%
+  );
+}
+
+.swiper-button-prev {
+  left: 0px !important;
+}
+
+.swiper-button-next {
+  right: 0px !important;
+  background-color: #eeeeeef2 !important;
+}
+
+.swiper-button-next:hover {
+  background-color: #fff !important;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: #fff;
+  width: 44px !important;
+  height: 44px !important;
+  padding: 12px;
+  border-radius: 50%;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px !important;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 20px !important;
+  font-weight: 900;
+  color: #3c6aff !important;
+  font-weight: 800;
+}
+
+/* ============================ Navbar animation */
+
+.stickyHeader {
+  animation: slideInDown 0.2s linear;
+}
+
+/*  */
+
+.rdrDefinedRangesWrapper {
+  display: none;
+}
+
+.rdrDayNumber span {
+  font-weight: 600 !important;
+  color: #575757 !important;
+}
+
+.rdrDay:not(.rdrDayPassive) .rdrInRange ~ .rdrDayNumber span,
+.rdrDay:not(.rdrDayPassive) .rdrStartEdge ~ .rdrDayNumber span,
+.rdrDay:not(.rdrDayPassive) .rdrEndEdge ~ .rdrDayNumber span,
+.rdrDay:not(.rdrDayPassive) .rdrSelected ~ .rdrDayNumber span {
+  color: #ffffffd9 !important;
+}
+
+.rdrDayDisabled span {
+  font-weight: 400 !important;
+  color: #d1d0d0d9 !important;
+}
+
+/* Hover effect for the country code button */
+.phone-input-custom .flag-dropdown:hover {
+  transition: all 0.3s ease;
+  border-radius: 12px 0 0 12px !important;
+}
+
+.phone-input-custom .flag-dropdown {
+  transition: all 0.3s ease;
+  /* border-radius: 12px 0 0 12px !important; */
+}
+
+.react-tel-input .selected-flag:hover,
+.react-tel-input .selected-flag:focus {
+  border-radius: 12px 0 0 12px !important;
+}
+
+.react-tel-input .flag-dropdown.open .selected-flag {
+  border-radius: 12px 0 0 12px !important;
+}
+
+.blockDashed {
+  width: 60px;
+  height: 2px;
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%239E9E9EFF' stroke-width='4' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+}
+
+.borderDashed {
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%23C0C0C0FF' stroke-width='2' stroke-dasharray='5%2c 10' stroke-dashoffset='14' stroke-linecap='square'/%3e%3c/svg%3e");
+}
+
+@keyframes slideInDown {
+  0% {
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+    visibility: visible;
+  }
+
+  100% {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Slider */
+.transparent-slide {
+  background-color: transparent !important;
+}
+
+.two-lines {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.offer_card_wrapper {
+  border-radius: 10px;
+  /* overflow: hidden; Ensures clipped edges inside the rounded border */
+}
+
+.offer_card {
+  clip-path: polygon(0 0, 100% 0, 45% 100%, 0% 100%);
+}
+
+/*  */
+.two-line-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  /* Limits to 2 lines */
+  -webkit-box-orient: vertical;
+  white-space: normal;
+}
+
+.hover-brightness-invert {
+  filter: brightness(0) invert(1);
+}
+
+.b2b-clipPath {
+  width: 100%;
+  background: linear-gradient(
+    110deg,
+    white 66.67%,
+    #7c93e9 66.67%,
+    #3d5fdd 100%
+  );
+}
+
+.my_truncate {
+  display: -webkit-box;
+  /* Use flexbox layout */
+  -webkit-box-orient: vertical;
+  /* Set the box orientation */
+  /* -webkit-line-clamp: 3;       */
+  overflow: hidden;
+  /* Hide overflow */
+  line-height: 1.5;
+  /* Set line height */
+  max-height: 4.5em;
+  /* 3 lines x line-height */
+}
+
+.blog_recent_card_truc_title {
+  -webkit-line-clamp: 2;
+}
+
+/* =============== */
+/* Container styles */
+.scrolling-words-container {
+  @apply flex items-center;
+}
+
+.scrolling-words-box {
+  @apply h-10 mx-auto overflow-hidden relative;
+}
+
+/* Animations */
+@keyframes scrollUp {
+  0%,
+  10% {
+    transform: translateY(0);
+  }
+
+  50%,
+  60% {
+    transform: translateY(-40%);
+  }
+
+  100% {
+    transform: translateY(-70%);
+  }
+}
+
+/* Animation applied to list */
+.scrolling-list {
+  @apply m-0 p-0 relative;
+  animation: scrollUp var(--animation-duration, 6s) infinite;
+}
+
+.scrolling-list li {
+  @apply flex items-center justify-end h-10 list-none;
+}
+
+/* b2b page */
+.clipTrap1 {
+  clip-path: polygon(0 0, 95% 0, 100% 100%, 0% 100%);
+}
+
+.clipTrap2 {
+  clip-path: polygon(0 0, 55% 0, 100% 100%, 45% 100%);
+}
+
+.clipPath-Arrow {
+  clip-path: polygon(0% 0%, 90% 0%, 100% 50%, 90% 100%, 0% 100%);
+}
+
+/* text slider */
+/* Container setup */
+.marquee-container {
+  height: 50px;
+  /* Height for one line */
+  overflow: hidden;
+  position: relative;
+}
+
+/* List setup */
+.marquee-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation: slide-dynamic infinite linear;
+}
+
+/* List items */
+.marquee-list li {
+  height: 50px;
+  /* Same height as the container */
+  line-height: 50px;
+  /* Vertically align text */
+  text-align: center;
+}
+
+/* Keyframes for sliding effect */
+@keyframes slide-dynamic {
+  0% {
+    transform: translateY(0);
+    /* Show the first line */
+  }
+
+  100% {
+    transform: translateY(-100%);
+    /* Slide through all lines */
+  }
+}
+
+#tod_Content h2 {
+  margin: 40px 40px 20px 0px;
+  text-align: center;
+  color: #000088;
+}
+
+#tod_Content h3 {
+  margin-top: 20px;
+}
+
+#tod_Content p {
+  margin: 20px 0px 0px 0px;
+}
+
+#tod_Content p:last-of-type {
+  margin-bottom: 28px;
+}
+.custom-swiper .swiper-pagination {
+  margin-left: 260px;
+  text-align: left;
+}
+.country-name {
+  color: #333;
+}
+.dial-code {
+  color: #333;
+}
+.form-control {
+  color: #333;
+}
+
+.swiper-slide:last-child {
+  margin-right: 0 !important;
+}
+
+/* Scoped to only .home-slider */
+.home-slider .swiper-pagination-bullet {
+  background-color: #969696;
+  opacity: 1;
+}
+
+.home-slider .swiper-pagination-bullet-active {
+  background-color: #eece3c;
+}
+
+.custom-arrow {
+  backdrop-filter: blur(3px);
+  background-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
